@@ -1,6 +1,10 @@
 name: Development build
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/development.yml'
 
 permissions:
   contents: read
